@@ -13,6 +13,6 @@ Fase 1|
 IMAP: permite consultar los correos desde varios dispositivos y mantiene todo sincronizado.
 POP3: descarga los correos en un dispositivo y puede eliminarlos del servidor.
 
-##Crear etiqueta 
+## Crear etiqueta 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/05ddf77a-fe82-460c-9c5c-5ce8564f478e" />
 para crear una etiqueta tendremos ue entrar a nuestro gmail y en la barra de la izquierda le damos al simbolo de mas para crear una etiqueta 
