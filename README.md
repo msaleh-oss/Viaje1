@@ -16,71 +16,66 @@ IMAP: permite consultar los correos desde varios dispositivos y mantiene todo si
 POP3: descarga los correos en un dispositivo y puede eliminarlos del servidor.
 
 ## Crear etiqueta 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/05ddf77a-fe82-460c-9c5c-5ce8564f478e" />
-para crear una etiqueta tendremos ue entrar a nuestro gmail y en la barra de la izquierda le damos al simbolo de mas para crear una etiqueta 
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/22c6cc19-c4d3-4d9b-bd82-424af113f5af" />
-Y para poner un color pulamos los tres puntos, le damos a color y elegimos el color 
+| Captura  | explicacion |
+|--------|------|
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/05ddf77a-fe82-460c-9c5c-5ce8564f478e" />    | para crear una etiqueta tendremos ue entrar a nuestro gmail y en la barra de la izquierda le damos al simbolo de mas para crear una etiqueta    |
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/22c6cc19-c4d3-4d9b-bd82-424af113f5af" />   | Y para poner un color pulamos los tres puntos, le damos a color y elegimos el color|
 
 ## Crear filtro 
-para craer un filtro entramos a nuestra cuenta de gmail, y le damos al icono que sale a la derecha, luego ponemos el nombre que quieras poner el filtro
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7ad0fd5b-f67a-413f-90a8-e2e9432819a7" />
-
- le damos a craer filtro y despues a aplicar la etiqueta y elegimos la eiqueta que queramos
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9040489c-ae8e-4201-890c-145d8f9e8589" />
-
-Y ahora repetimos El proceso
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/db8b1188-3ce5-463f-af60-c0b2a96fd8d2" />
-
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2413c8d2-4c42-4ad0-9969-821d12b0e70a" />
+| Captura | Explicación |
+|---------|-------------|
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7ad0fd5b-f67a-413f-90a8-e2e9432819a7" />        |    para craer un filtro entramos a nuestra cuenta de gmail, y le damos al icono que sale a la derecha, luego ponemos el nombre que quieras poner el filtro  |
+|  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9040489c-ae8e-4201-890c-145d8f9e8589" />       |    le damos a craer filtro y despues a aplicar la etiqueta y elegimos la eiqueta que queramos|
+|<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/db8b1188-3ce5-463f-af60-c0b2a96fd8d2" />         |   Y ahora repetimos El proceso     |
+|  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2413c8d2-4c42-4ad0-9969-821d12b0e70a" />      |             |
 
 ## Marcrar profe como importante 
-para Marcrar un profe como importante entramos a nuestra cuenta de Gmail, y le damos al icono que sale a la derecha, luego ponemos el Gmail del professor 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b4e995fa-47b4-41eb-a081-29775c2e21bf" />
-luego le damos a crater filtro y pulsamos Marcrar siempre  como importante y le damos a crater filtro
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a88af83a-6d23-4c07-a728-01c7b02b4f89" />
-
-y repetimos El proceso 
-
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ddbec5dd-3119-483f-9a18-1c27e4551eff" />
-
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c5863cb1-e061-4eac-8c3c-4a6fa18ab82f" />
+| Captura | Explicación |
+|---------|-------------|
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b4e995fa-47b4-41eb-a081-29775c2e21bf" />        | para Marcrar un profe como importante entramos a nuestra cuenta de Gmail, y le damos al icono que sale a la derecha, luego ponemos el Gmail del professor             |
+|  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a88af83a-6d23-4c07-a728-01c7b02b4f89" />  | luego le damos a crear filtro y pulsamos Marcrar siempre  como importante y le damos a crear filtro|
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ddbec5dd-3119-483f-9a18-1c27e4551eff" />    |y repetimos El proceso  |
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c5863cb1-e061-4eac-8c3c-4a6fa18ab82f" /> |             
 
 
 ## Activar la respuesta automática de vacaciones
 
 En Gmail tienes que configurar una respuesta automática que se enviará cuando alguien te escriba durante tus vacaciones
-Paso 1. Abre la configuración
-1. Entra en Gmail, pulsa el icono del engranaje , arriba a la derecha pulsa Ver todos los ajustes, En la pestaña «General», baja hasta encontrar «Respuesta automática».
-   
-<img src="blob:chrome-untrusted://media-app/3d9352b5-4307-42ac-a1b7-b07216c46738" alt="Screenshot 2026-11-29 20.55.58.png"/><img width="1090" height="358" alt="image" src="https://github.com/user-attachments/assets/cf092228-27ec-48b3-adb3-dae311021280" />
+
+| Captura | Explicación |
+|---------|-------------|
+| <img src="blob:chrome-untrusted://media-app/3d9352b5-4307-42ac-a1b7-b07216c46738" alt="Screenshot 2026-11-29 20.55.58.png"/><img width="1090" height="358" alt="image" src="https://github.com/user-attachments/assets/cf092228-27ec-48b3-adb3-dae311021280" />        |   Entra en Gmail, pulsa el icono del engranaje , arriba a la derecha pulsa Ver todos los ajustes, En la pestaña General, baja hasta encontrar «Respuesta automática».           |
+
 
 ponemos El texto y guardamos la respuesta automática 
 
 ## Fase 2
-<img width="1442" height="507" alt="imagen" src="https://github.com/user-attachments/assets/4058b77b-cae0-4d3b-b416-34c631c2e2d2" />
 
-para comprobar el IMAP entramos a nuestra configuración de gmail y vamos al apartado de imap/pop 
+## IMAP
+| Captura | Explicación |
+|---------|-------------|
+| <img width="1442" height="507" alt="imagen" src="https://github.com/user-attachments/assets/4058b77b-cae0-4d3b-b416-34c631c2e2d2" />        |para comprobar el IMAP entramos a nuestra configuración de gmail y vamos al apartado de imap/pop |
 
-
-<img width="1717" height="969" alt="imagen" src="https://github.com/user-attachments/assets/0f9b866c-4444-46b1-91fa-9a26f9bdd805" />
-
-Para comprobar que la etiqueta funcione, entramos a otro gmail y mandamos un mail luego entramos a la etiqueta para ver si esta bien
-
-
-<img width="1717" height="969" alt="imagen" src="https://github.com/user-attachments/assets/32e749bc-37b7-4aa8-8adf-371052abc5de" />
-
-Ahora respondemos para comprobar que llega el gmail a la otra cuenta
+## Etiqueta
+| Captura | Explicación |
+|---------|-------------|
+| <img width="1717" height="969" alt="imagen" src="https://github.com/user-attachments/assets/0f9b866c-4444-46b1-91fa-9a26f9bdd805" />        | Para comprobar que la etiqueta funcione, entramos a otro gmail y mandamos un mail luego entramos a la etiqueta para ver si esta bien
+             |
 
 
-<img width="1376" height="840" alt="imagen" src="https://github.com/user-attachments/assets/35e00903-8a6e-4120-aa67-9808efae58f7" />
+## respuesta
+| Captura | Explicación |
+|---------|-------------|
+| <img width="1717" height="969" alt="imagen" src="https://github.com/user-attachments/assets/32e749bc-37b7-4aa8-8adf-371052abc5de" />        | Ahora respondemos para comprobar que llega el gmail a la otra cuenta |
 
-para ver el original del correo le das a los 3 puntos luego a mostrar original 
 
+## original
+| Captura | Explicación |
+|---------|-------------|
+| <img width="1376" height="840" alt="imagen" src="https://github.com/user-attachments/assets/35e00903-8a6e-4120-aa67-9808efae58f7" />       |  para ver el original del correo le das a los 3 puntos luego a mostrar original  |
+| <img width="1772" height="750" alt="imagen" src="https://github.com/user-attachments/assets/d5d41dcf-f76f-4692-bd85-442ae9967b94" /> | Y nos meterán en esta pagina y ahi encontramps el SPF,DKIM Y DMARC|
 
-<img width="1772" height="750" alt="imagen" src="https://github.com/user-attachments/assets/d5d41dcf-f76f-4692-bd85-442ae9967b94" />
-
-Y nos meterán en esta pagina y ahi encontramps el SPF,DKIM Y DMARC
 
 
 **SPF:** es un sistema que comprueba si el servidor que envía un correo electrónico está autorizado para enviar mensajes en nombre de un dominio.
@@ -91,16 +86,22 @@ Y nos meterán en esta pagina y ahi encontramps el SPF,DKIM Y DMARC
 
 
 ## La respuesta automática
-<img width="1390" height="552" alt="imagen" src="https://github.com/user-attachments/assets/c2138280-9418-434c-bdbc-702856f0a747" />
+| Captura | Explicación |
+|---------|-------------|
+| <img width="1390" height="552" alt="imagen" src="https://github.com/user-attachments/assets/c2138280-9418-434c-bdbc-702856f0a747" />        | La respuesta automática     |
+
 
 ## Filtro
-<img width="374" height="307" alt="imagen" src="https://github.com/user-attachments/assets/a484c097-af38-4d50-bea3-d5578a9ddd3e" />
+| Captura | Explicación |
+|---------|-------------|
+| <img width="374" height="307" alt="imagen" src="https://github.com/user-attachments/assets/a484c097-af38-4d50-bea3-d5578a9ddd3e" />        |  Estos son lo filtros  |
 
-## Comprobacion de la respuesta automatica 
-<img width="870" height="463" alt="imagen" src="https://github.com/user-attachments/assets/a86af5e7-4a66-4c20-b6ea-9d54450aa939" />
+## Comprobaciones
 
-## Comprobacion de los filtros 
-<img width="1788" height="831" alt="imagen" src="https://github.com/user-attachments/assets/b84a2e2b-b75c-4cc5-b628-69961846bd82" />
+| Captura | Explicación |
+|---------|-------------|
+| <img width="870" height="463" alt="imagen" src="https://github.com/user-attachments/assets/a86af5e7-4a66-4c20-b6ea-9d54450aa939" /> | Comprobamos de que funcione la respuesta automatica   |
+| <img width="1788" height="831" alt="imagen" src="https://github.com/user-attachments/assets/b84a2e2b-b75c-4cc5-b628-69961846bd82" />        |  Comprobamos que funcione los filtros           |
 
 ## Lista de proves 
 
