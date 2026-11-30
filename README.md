@@ -34,8 +34,8 @@ Y ahora repetimos El proceso
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2413c8d2-4c42-4ad0-9969-821d12b0e70a" />
 
-## Marcrar profe como important 
-para Marcrar un profe como importante entramos a nuestra cuenta de gmail, y le damos al icono que sale a la derecha, luego ponemos el Gmail del professor 
+## Marcrar profe como importante 
+para Marcrar un profe como importante entramos a nuestra cuenta de Gmail, y le damos al icono que sale a la derecha, luego ponemos el Gmail del professor 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b4e995fa-47b4-41eb-a081-29775c2e21bf" />
 luego le damos a crater filtro y pulsamos Marcrar siempre  como importante y le damos a crater filtro
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a88af83a-6d23-4c07-a728-01c7b02b4f89" />
@@ -53,5 +53,28 @@ Paso 1. Abre la configuración
 1. Entra en Gmail, pulsa el icono del engranaje , arriba a la derecha pulsa Ver todos los ajustes, En la pestaña «General», baja hasta encontrar «Respuesta automática».
    
 <img src="blob:chrome-untrusted://media-app/3d9352b5-4307-42ac-a1b7-b07216c46738" alt="Screenshot 2026-11-29 20.55.58.png"/><img width="1090" height="358" alt="image" src="https://github.com/user-attachments/assets/cf092228-27ec-48b3-adb3-dae311021280" />
-ponemos El texto y guardamos la respuesta automatica 
+ponemos El texto y guardamos la respuesta automática 
+
+## Fase 2
+<img width="1442" height="507" alt="imagen" src="https://github.com/user-attachments/assets/4058b77b-cae0-4d3b-b416-34c631c2e2d2" />
+para comprobar el IMAP entramos a nuestra configuración de gmail y vamos al apartado de imap/pop 
+
+<img width="1717" height="969" alt="imagen" src="https://github.com/user-attachments/assets/0f9b866c-4444-46b1-91fa-9a26f9bdd805" />
+Para comprobar que la etiqueta funcione, entramos a otro gmail y mandamos un mail luego entramos a la etiqueta para ver si esta bien
+
+<img width="1717" height="969" alt="imagen" src="https://github.com/user-attachments/assets/32e749bc-37b7-4aa8-8adf-371052abc5de" />
+Ahora respondemos para comprobar que llega el gmail a la otra cuenta
+
+<img width="1376" height="840" alt="imagen" src="https://github.com/user-attachments/assets/35e00903-8a6e-4120-aa67-9808efae58f7" />
+para ver el original del correo le das a los 3 puntos luego a mostrar original 
+
+<img width="1772" height="750" alt="imagen" src="https://github.com/user-attachments/assets/d5d41dcf-f76f-4692-bd85-442ae9967b94" />
+Y nos meterán en esta pagina y ahi encontramps el SPF,DKIM Y DMARC
+
+**SPF:** es un sistema que comprueba si el servidor que envía un correo electrónico está autorizado para enviar mensajes en nombre de un dominio.
+
+**DKIM:** es un sistema que utiliza una firma digital para comprobar que el mensaje es auténtico y que no ha sido modificado durante el envío.
+
+**DMARC:** es un sistema que utiliza SPF y DKIM para proteger los dominios frente a correos falsos o suplantaciones de identidad.
+
 
