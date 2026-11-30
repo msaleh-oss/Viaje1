@@ -116,3 +116,12 @@ Y nos meterán en esta pagina y ahi encontramps el SPF,DKIM Y DMARC
 | 8 | Actividad | Etiqueta Trabajo | Se aplica la etiqueta |
 | 9 | Entrega | Importante | Se marca como importante |
 | 10 | Consulta | Respuesta automática | Se envía una respuesta automática |
+
+## Fase 3
+
+https://docs.google.com/spreadsheets/d/1qBRbC1OxhxC4Sbqsy5Gf9-rwY1KktZ7ifz-u5wcSjCU/edit?usp=sharing
+Este es la hoja de calculo para saber cuanto gastaremos en el viaje 
+
+calenario del viaje 
+-<img width="956" height="746" alt="imagen" src="https://github.com/user-attachments/assets/90945827-d191-4b3d-87e0-5453207adeff" />
+
