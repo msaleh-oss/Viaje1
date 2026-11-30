@@ -120,6 +120,7 @@ ponemos El texto y guardamos la respuesta automática
 
 ## Fase 3
 
+## Hoja de calculo 
 https://docs.google.com/spreadsheets/d/1qBRbC1OxhxC4Sbqsy5Gf9-rwY1KktZ7ifz-u5wcSjCU/edit?usp=sharing
 Este es la hoja de calculo para saber cuanto gastaremos en el viaje 
 
@@ -129,5 +130,15 @@ Este es la hoja de calculo para saber cuanto gastaremos en el viaje
 
 Para crearlo debes acceder a Google Calendar y crear un calendario con el nombre del viaje. Después, puede añadir los eventos, indicando sus fechas, horarios y lugares. También puede configurar recordatorios y compartir el calendario con los demás viajeros para organizar mejor el viaje.
 
+## Google taskes 
+| Captura | Explicación |
+|---------|-------------|
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2d52eef0-df73-4938-a361-5fd41deb0f2b" /> | Estas son tascas que haremos durante El Viaje  |
+
+Para crearlo debes acceder a Google Calendar y seleccionar Crea y después Tare. A continuación, debe escribir el nombre de la tarea, establecer una fecha y una hora y, si lo desea, añadir una descripción. Finalmente, debe guardar la tarea para que aparezca en su calendario y pueda consultar cuándo debe realizarla.
+
+## Compatirlo con un compañero
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/fe60c4c7-12af-4e3a-95c1-9d404e5147da" />
+para Compatirlo con UN companero debes acceder a Google Calendar, seleccionar el calendario del viaje y entrar en «Configuración y uso compartido». Después, debe añadir el correo electrónico de su compañero y elegir los permisos que tendrá. Finalmente, debe pulsar «Enviar» para compartir el calendario y permitir que ambos puedan consultar las actividades del viaje.
 
 
