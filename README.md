@@ -21,8 +21,8 @@ POP3: descarga los correos en un dispositivo y puede eliminarlos del servidor.
 
 | Captura  | explicacion |
 |--------|------|
-| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/05ddf77a-fe82-460c-9c5c-5ce8564f478e" />    | para crear una etiqueta tendremos ue entrar a nuestro gmail y en la barra de la izquierda le damos al simbolo de mas para crear una etiqueta    |
-| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/22c6cc19-c4d3-4d9b-bd82-424af113f5af" />   | Y para poner un color pulamos los tres puntos, le damos a color y elegimos el color|
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/05ddf77a-fe82-460c-9c5c-5ce8564f478e" />    | para crear una etiqueta tendremos que entrar a nuestro gmail y en la barra de la izquierda le damos al simbolo de mas para crear una etiqueta    |
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/22c6cc19-c4d3-4d9b-bd82-424af113f5af" />   | Y para poner un color pulsamos los tres puntos, le damos a color y elegimos el color|
 
 ## Crear filtro 
 | Captura | Explicación |
@@ -125,6 +125,8 @@ ponemos El texto y guardamos la respuesta automática
 ## Hoja de calculo 
 https://docs.google.com/spreadsheets/d/1qBRbC1OxhxC4Sbqsy5Gf9-rwY1KktZ7ifz-u5wcSjCU/edit?usp=sharing
 Este es la hoja de calculo para saber cuanto gastaremos en el viaje 
+
+## Google calender
 
 | Captura | Explicación |
 |---------|-------------|
