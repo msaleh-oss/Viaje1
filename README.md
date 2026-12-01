@@ -122,6 +122,17 @@ ponemos El texto y guardamos la respuesta automática
 
 ## Fase 3
 
+## Google Maps 
+| Captura | Explicación |
+| :--- | :--- |
+|<img width="1863" height="961" alt="imagen" src="https://github.com/user-attachments/assets/1fd85002-1c97-4cde-ad53-f4c984d8e837" />
+ | En este primer tramo (días 1 al 4), tras llegar en avión a Tánger y trasladarse en taxi al centro, se recorre a pie la Medina, el Gran Zoco, la Kasbah y el Café Hafa. Luego se visita en Grand Taxi el Cabo Espartel y las Cuevas de Hércules, finalizando con una excursión en tren a Asilah.    |
+|<img width="1863" height="961" alt="imagen" src="https://github.com/user-attachments/assets/33c9ebb4-6e11-4cfa-8bc5-1aa7224c16f4" />
+ | En este segundo tramo (días 5 al 7), se realiza una excursión en autobús CTM para recorrer a pie la ciudad azul de Chefchaouen, la cascada Ras El Maa y la Mezquita Española. De regreso en Tánger, se visita en taxi el Parque Perdicaris y se realizan compras a pie por el Zoco Chico y el Boulevard Pasteur, finalizando con un paseo por la Corniche y Marshan antes de tomar el taxi al aeropuerto para el vuelo de vuelta.    |
+
+
+
+
 ## Hoja de calculo 
 https://docs.google.com/spreadsheets/d/1qBRbC1OxhxC4Sbqsy5Gf9-rwY1KktZ7ifz-u5wcSjCU/edit?usp=sharing
 Este es la hoja de calculo para saber cuanto gastaremos en el viaje 
